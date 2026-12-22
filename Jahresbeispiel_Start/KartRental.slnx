@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KartRental.Tests/KartRental.Tests.csproj" />
+  <Project Path="KartRental/KartRental.csproj" />
+</Solution>
