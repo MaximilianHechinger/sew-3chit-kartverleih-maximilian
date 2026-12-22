@@ -1,6 +1,6 @@
 # Logbuch Jahresbeispiel Kart-Verleih
 
-**Name:** 
+**Maximilian Hechinger:** 
 
 Je Schritt eine Zeile, im selben Commit wie der Code. Hilfe von Mitschülern, aus dem Internet oder
 von einer KI trägst du in der letzten Spalte ein: wofür und womit. Im Code zusätzlich als Kommentar
