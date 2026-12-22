@@ -10,6 +10,6 @@ public class Kart : AVehicle
 
     public override int PriceFor(int laps)
     {
-        throw new NotImplementedException(); // Step 1
+        return laps * 4;
     }
 }

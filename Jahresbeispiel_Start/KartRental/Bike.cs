@@ -10,6 +10,11 @@ public class Bike : AVehicle
 
     public override int PriceFor(int laps)
     {
-        throw new NotImplementedException(); // Step 1
+        int coins;
+        for(int rounds, rounds <= laps, rounds++)
+            if (rounds % 4 == 0)
+                coins = coins;
+            coins += 3;
+        return coins;
     }
 }
